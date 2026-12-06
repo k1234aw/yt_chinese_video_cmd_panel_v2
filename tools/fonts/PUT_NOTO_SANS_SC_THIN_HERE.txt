@@ -1,0 +1,8 @@
+If FFmpeg still does not render the Thin face, put your own
+Noto Sans SC Thin .otf or .ttf file in this folder.
+
+Example:
+  NotoSansSC-Thin.otf
+  NotoSansSC-Thin.ttf
+
+No font file is included in this update.

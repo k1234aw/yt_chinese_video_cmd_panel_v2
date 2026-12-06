@@ -1,0 +1,841 @@
+﻿1
+00:00:00,080 --> 00:00:04,220
+What's up? I'm Troubleshoot. The Warogs play
+test weekend is almost over, but
+
+2
+00:00:04,240 --> 00:00:07,420
+I'm sure there's more to come in the near
+future. In this video, I've
+
+3
+00:00:07,440 --> 00:00:09,820
+painstakingly benchmarked every single
+
+4
+00:00:09,840 --> 00:00:14,220
+in-game graphics option there is to show you
+what you need to change for the best
+
+5
+00:00:14,240 --> 00:00:17,900
+possible performance. While there are a couple
+of comparison images in game,
+
+6
+00:00:17,920 --> 00:00:21,259
+which is always nice to see. In the
+description down below, you'll find my
+
+7
+00:00:21,279 --> 00:00:25,499
+FPS benchmarking testing website linked where
+you can compare individual
+
+8
+00:00:25,519 --> 00:00:27,579
+graphics options and see the difference
+
+9
+00:00:27,599 --> 00:00:29,980
+between them in real time as well as
+
+10
+00:00:30,000 --> 00:00:32,379
+checking FPS performance graphs down
+
+11
+00:00:32,399 --> 00:00:36,620
+below them. And every single in-game graphics
+option is listed here. I'll be
+
+12
+00:00:36,640 --> 00:00:39,740
+showing a couple of these quickly in the
+video, but again, head to this website
+
+13
+00:00:39,760 --> 00:00:43,420
+if you want more details. Obviously, to begin,
+first of all, before we change
+
+14
+00:00:43,440 --> 00:00:47,580
+any in-game graphics options, make sure your
+PC is up to date, including
+
+15
+00:00:47,600 --> 00:00:51,420
+Windows, your graphics card, as well as your
+BIOS. I'll assume that you've
+
+16
+00:00:51,440 --> 00:00:55,100
+already done all of those. Let's get straight
+to maximizing our performance,
+
+17
+00:00:55,120 --> 00:00:58,379
+keeping the game looking as good as possible.
+In the bottom right, click the
+
+18
+00:00:58,399 --> 00:01:03,420
+settings button and head across to video.
+Inside of here, under the display
+
+19
+00:01:03,440 --> 00:01:06,779
+tab, you'll see a couple of different options.
+Windowed full screen should be
+
+20
+00:01:06,799 --> 00:01:10,300
+more than fine for display mode, but they do
+offer regular full screen as
+
+21
+00:01:10,320 --> 00:01:13,740
+well, which is nice to see. Make sure your
+resolution matches your display.
+
+22
+00:01:13,760 --> 00:01:16,700
+Brightness and sharpness are your preference.
+Frame rate limit, I'd
+
+23
+00:01:16,720 --> 00:01:20,540
+recommend leaving uncapped and VSYNC turned
+off, unless you're getting screen
+
+24
+00:01:20,560 --> 00:01:24,060
+tearing, in which case you can lock it to your
+screen's refresh rate. If you've
+
+25
+00:01:24,080 --> 00:01:27,900
+got an Nvidia GPU, I'd highly recommend
+enabling Nvidia reflex. And if you've
+
+26
+00:01:27,920 --> 00:01:31,660
+got an incredibly low powered CPU, consider
+enabled plus boost. Then the
+
+27
+00:01:31,680 --> 00:01:35,580
+main menu FPS limit, it's fine to leave this
+enabled. doesn't really matter. And
+
+28
+00:01:35,600 --> 00:01:36,620
+at the very bottom, we've got
+
+29
+00:01:36,640 --> 00:01:38,540
+anti-aliasing, which should be turned on
+
+30
+00:01:38,560 --> 00:01:42,380
+by default, either DLSS or AMD FSR3 on
+
+31
+00:01:42,400 --> 00:01:46,779
+the quality preset. I would recommend leaving
+upscaling turned on, at least in
+
+32
+00:01:46,799 --> 00:01:50,300
+the current builds. Performance is pretty good
+compared to some other
+
+33
+00:01:50,320 --> 00:01:54,379
+recent AAA titles, but I'm pretty sure you do
+still need upscaling if you're
+
+34
+00:01:54,399 --> 00:01:58,620
+playing at 2K or 4K, especially if you're not
+running the best the best
+
+35
+00:01:58,640 --> 00:02:02,779
+hardware. With those changes in mind, I'll
+click apply here. And we can move
+
+36
+00:02:02,799 --> 00:02:07,099
+across to the quality tab at the top here.
+Inside of this, we've got a couple
+
+37
+00:02:07,119 --> 00:02:08,620
+of different options in the overall
+
+38
+00:02:08,640 --> 00:02:11,100
+quality area. And this allows us to
+
+39
+00:02:11,120 --> 00:02:14,299
+change between overkill, high, medium,
+
+40
+00:02:14,319 --> 00:02:18,859
+low, and potato. Most of these options are
+available down below. The only
+
+41
+00:02:18,879 --> 00:02:22,939
+option that you can't customize really is the
+overkill option, which maxes out
+
+42
+00:02:22,959 --> 00:02:25,180
+everything to a hidden extra level.
+
+43
+00:02:25,200 --> 00:02:29,340
+There's only a few toggles that you can change
+like depth of field, motion blur,
+
+44
+00:02:29,360 --> 00:02:33,740
+etc. While performance does increase steadily
+as you lower this option, I'd
+
+45
+00:02:33,760 --> 00:02:37,740
+recommend choosing high at highest. So, we can
+customize the in-game graphics
+
+46
+00:02:37,760 --> 00:02:42,140
+options. The difference between overkill and
+high isn't all that much except for
+
+47
+00:02:42,160 --> 00:02:46,140
+maybe some rate tracing or something like that
+on the highest option. most
+
+48
+00:02:46,160 --> 00:02:50,380
+noticeable in the average FPS loss. But
+lowering it to high gives us a pretty
+
+49
+00:02:50,400 --> 00:02:54,219
+good boost in performance with a trend that
+continues each step that we go down
+
+50
+00:02:54,239 --> 00:02:56,620
+depending on how GPU limited you are. So
+
+51
+00:02:56,640 --> 00:03:00,780
+for me, I'll start off on high and lower a
+couple of options. I'll be running
+
+52
+00:03:00,800 --> 00:03:03,980
+through them in the order that they appear in
+this list, but the order on my
+
+53
+00:03:04,000 --> 00:03:06,540
+website is sorted by highest impact all
+
+54
+00:03:06,560 --> 00:03:10,540
+the way down to lowest impact. So keep that in
+mind if you're following along
+
+55
+00:03:10,560 --> 00:03:14,540
+there. Mesh detail has to do with the
+geometric quality of objects and
+
+56
+00:03:14,560 --> 00:03:17,820
+terrain. And through changing this option,
+you'll see a couple of small
+
+57
+00:03:17,840 --> 00:03:21,740
+decals and objects disappearing the lower you
+go. Performance-wise, you will
+
+58
+00:03:21,760 --> 00:03:25,980
+see a steady increase as you lower the option
+with a pretty big boost coming at
+
+59
+00:03:26,000 --> 00:03:29,420
+medium. So, that's where I'd recommend you set
+it and forget it. Otherwise, if
+
+60
+00:03:29,440 --> 00:03:33,660
+you need more performance, try low at lowest.
+Potato removes a couple of
+
+61
+00:03:33,680 --> 00:03:37,740
+smaller decals and objects. View distance, at
+least in the current build,
+
+62
+00:03:37,760 --> 00:03:40,779
+doesn't seem to have all that much impact. You
+can see the difference
+
+63
+00:03:40,799 --> 00:03:44,859
+between high and low here. I don't think too
+many things are unloaded. And you'll
+
+64
+00:03:44,879 --> 00:03:48,620
+see a small increase in performance when you
+lower this option to potato.
+
+65
+00:03:48,640 --> 00:03:52,620
+Otherwise, everything else is exactly the
+same. Have this set to either potato
+
+66
+00:03:52,640 --> 00:03:56,700
+or high and forget about it. Shading is a
+pretty heavy hitter when it comes to
+
+67
+00:03:56,720 --> 00:03:58,620
+performance with a steady increase in
+
+68
+00:03:58,640 --> 00:04:00,779
+performance from medium to low and
+
+69
+00:04:00,799 --> 00:04:04,219
+potato from 100 to around 120 fps.
+
+70
+00:04:04,239 --> 00:04:07,900
+Potato does seem to turn off a couple of water
+puddles and things like that. So,
+
+71
+00:04:07,920 --> 00:04:10,299
+I'd recommend leaving this at low at
+
+72
+00:04:10,319 --> 00:04:11,980
+lowest. Otherwise, if you're clawing for
+
+73
+00:04:12,000 --> 00:04:15,260
+FPS from 110 to 120, you can get quite a
+
+74
+00:04:15,280 --> 00:04:19,260
+few more by lowering this to potato. For me,
+I'll be setting this to low and
+
+75
+00:04:19,280 --> 00:04:22,300
+leaving it there. This is the only option that
+changing requires you to
+
+76
+00:04:22,320 --> 00:04:25,739
+restart your game. And if you want to try the
+different presets up above, you
+
+77
+00:04:25,759 --> 00:04:29,020
+can leave this option where it is and you
+won't need to restart your game,
+
+78
+00:04:29,040 --> 00:04:32,540
+allowing you to try the different quality
+options in game without having
+
+79
+00:04:32,560 --> 00:04:37,100
+to restart except for the overkill option.
+Then global illumination enabled
+
+80
+00:04:37,120 --> 00:04:40,459
+or disabled in this image doesn't seem to have
+that much of an impact, but when
+
+81
+00:04:40,479 --> 00:04:44,300
+you compare them side to side, the world
+definitely feels much more alive with
+
+82
+00:04:44,320 --> 00:04:46,860
+this turned on. That being said, from
+
+83
+00:04:46,880 --> 00:04:50,540
+100 to 120 FPS, disabling this for a 20%
+
+84
+00:04:50,560 --> 00:04:52,780
+performance boost. If you need more FPS,
+
+85
+00:04:52,800 --> 00:04:57,100
+I'd recommend disabling this and leaving your
+shadows turned on. If you can
+
+86
+00:04:57,120 --> 00:05:00,380
+handle it, I'd recommend leaving it enabled.
+It makes the world feel quite a
+
+87
+00:05:00,400 --> 00:05:02,940
+bit more alive. Then shadows. Each step
+
+88
+00:05:02,960 --> 00:05:07,179
+that you go down progressively makes the
+shadows more pixelated or blurry until
+
+89
+00:05:07,199 --> 00:05:11,739
+eventually potato, they're completely removed.
+I would not recommend potato at
+
+90
+00:05:11,759 --> 00:05:13,500
+all unless you want this to look like a
+
+91
+00:05:13,520 --> 00:05:16,060
+mobile game and instead having it at low
+
+92
+00:05:16,080 --> 00:05:20,540
+at lowest. That being said, low to high
+there's almost no impact in performance.
+
+93
+00:05:20,560 --> 00:05:24,700
+So, I'll leave this all the way up on high.
+Then reflections. Lowering this
+
+94
+00:05:24,720 --> 00:05:27,899
+should lower the resolution of reflections
+until eventually though
+
+95
+00:05:27,919 --> 00:05:32,060
+turned off on potato. Screen space reflections
+are incredibly cheap, and I
+
+96
+00:05:32,080 --> 00:05:35,980
+assume that's what they're using here, as
+changing the option between high to
+
+97
+00:05:36,000 --> 00:05:39,660
+potato doesn't seem to have any impact on
+performance, even though they say
+
+98
+00:05:39,680 --> 00:05:41,820
+severe GPU impact. I would assume
+
+99
+00:05:41,840 --> 00:05:43,820
+leaving this turned on should be fine on
+
+100
+00:05:43,840 --> 00:05:48,380
+most systems, unless you're really GPU
+limited, already struggling for FPS. For
+
+101
+00:05:48,400 --> 00:05:52,540
+me, as I see no difference, I'll be leaving
+this on high. Then effects. This
+
+102
+00:05:52,560 --> 00:05:55,260
+one's difficult to see, and I benchmarked it
+while I was standing in
+
+103
+00:05:55,280 --> 00:05:58,780
+front of a burning helicopter. Comparing these
+on my website, there's not too
+
+104
+00:05:58,800 --> 00:06:02,140
+much of a difference between these, at least
+from what I could see. Maybe fewer
+
+105
+00:06:02,160 --> 00:06:06,220
+particles appearing on the lower options,
+possibly lower quality smoke,
+
+106
+00:06:06,240 --> 00:06:10,220
+but as everything's basically exactly the same
+besides some change in average
+
+107
+00:06:10,240 --> 00:06:14,140
+FPS based on what's happening around us in the
+center of combat, I'd recommend
+
+108
+00:06:14,160 --> 00:06:17,660
+leaving this on high. It doesn't seem to have
+that much of an impact. Particle
+
+109
+00:06:17,680 --> 00:06:21,260
+spawn rate was difficult to benchmark as well.
+There wasn't a consistent amount
+
+110
+00:06:21,280 --> 00:06:22,940
+of fire I could probably benchmark.
+
+111
+00:06:22,960 --> 00:06:26,540
+vehicles exploding only seem to catch fire for
+a short while before the fire
+
+112
+00:06:26,560 --> 00:06:30,380
+vanishes. That being said, staring at some
+smoke and sparks, the option didn't
+
+113
+00:06:30,400 --> 00:06:33,980
+result in any performance impact throughout
+any of the options. So, I'd
+
+114
+00:06:34,000 --> 00:06:37,420
+recommend leaving this on high and forgetting
+about it unless your FPS
+
+115
+00:06:37,440 --> 00:06:39,100
+tanks whenever something explodes.
+
+116
+00:06:39,120 --> 00:06:43,500
+Moving down to post-processing. This mostly
+has to do with, I assume, ambient
+
+117
+00:06:43,520 --> 00:06:47,420
+occlusion. At least that's what mainly appears
+on the FPS comparison that I've
+
+118
+00:06:47,440 --> 00:06:49,100
+made and the one that they have here.
+
+119
+00:06:49,120 --> 00:06:53,179
+Average FPS was a little bit lower on high.
+However, changing this option in
+
+120
+00:06:53,199 --> 00:06:57,340
+game did remove quite a few grass objects
+during benchmarking that didn't
+
+121
+00:06:57,360 --> 00:07:00,700
+appear when I raised things back up. I don't
+think you should see that much of
+
+122
+00:07:00,720 --> 00:07:03,980
+a performance difference with this option. I'd
+recommend leaving this on
+
+123
+00:07:04,000 --> 00:07:06,220
+medium. Motion blur enabled or disabled.
+
+124
+00:07:06,240 --> 00:07:09,579
+I couldn't see a difference. While traveling
+in a vehicle, this might
+
+125
+00:07:09,599 --> 00:07:11,980
+currently be broken or not implemented.
+
+126
+00:07:12,000 --> 00:07:15,739
+Then depth of field. This as well, getting
+super close to an object, I
+
+127
+00:07:15,759 --> 00:07:18,940
+didn't see the background become blurium.
+Enabled or disabled, it
+
+128
+00:07:18,960 --> 00:07:20,619
+shouldn't matter. lens flare as well.
+
+129
+00:07:20,639 --> 00:07:21,980
+You'd expect to make a difference.
+
+130
+00:07:22,000 --> 00:07:25,579
+However, when I created a lens flare looking
+through a graded surface
+
+131
+00:07:25,599 --> 00:07:29,820
+straight to the sun, it didn't seem to affect
+this in terms of god rays, bloom,
+
+132
+00:07:29,840 --> 00:07:33,100
+etc. And performance-wise, I don't think you
+would see any difference here.
+
+133
+00:07:33,120 --> 00:07:37,980
+However, during benchmarking, I moved from 129
+to 133 fps. Meaning, if you're
+
+134
+00:07:38,000 --> 00:07:40,940
+looking for more performance, I'd recommend
+turning off lens flare or
+
+135
+00:07:40,960 --> 00:07:44,619
+maybe turning down the quality. Then, bloom. I
+didn't see a performance
+
+136
+00:07:44,639 --> 00:07:48,459
+difference here. Have this set as you see fit.
+I think enabled looks a little
+
+137
+00:07:48,479 --> 00:07:50,780
+bit prettier. Then down to textures.
+
+138
+00:07:50,800 --> 00:07:54,619
+Starting off at world. This option had quite
+literally the least impact out of
+
+139
+00:07:54,639 --> 00:07:58,299
+absolutely everything. And I assume it only
+affects systems that are already
+
+140
+00:07:58,319 --> 00:08:01,899
+heavily VRAM strained. As long as you've got
+more than enough VRAM, leave this on
+
+141
+00:08:01,919 --> 00:08:05,179
+high and forget about it. Then character. Each
+step that you go down
+
+142
+00:08:05,199 --> 00:08:08,859
+here progressively makes characters clothes,
+skins, gloves, and things like
+
+143
+00:08:08,879 --> 00:08:13,019
+that lower in resolution, making them look
+more plasticky the lower you go.
+
+144
+00:08:13,039 --> 00:08:16,299
+Now, performance-wise, even with lots of
+players around, I didn't see too much of
+
+145
+00:08:16,319 --> 00:08:19,500
+a difference here. I'd recommend probably
+leaving this on high if you've
+
+146
+00:08:19,520 --> 00:08:23,500
+got enough VRAM available to hold all of the
+extra textures. Then, down to
+
+147
+00:08:23,520 --> 00:08:27,579
+effects. Again, this one was super hard to
+benchmark, but where I was able to, I
+
+148
+00:08:27,599 --> 00:08:30,619
+didn't see that much of a difference both
+visually and performance-wise
+
+149
+00:08:30,639 --> 00:08:32,459
+between these, so I'll leave it on high.
+
+150
+00:08:32,479 --> 00:08:36,459
+Texture streaming is difficult to benchmark as
+it only really affects
+
+151
+00:08:36,479 --> 00:08:40,379
+systems that are VRAM strained. If you've got
+more than enough VRAM, leave
+
+152
+00:08:40,399 --> 00:08:43,819
+this cranked all the way up on high and you
+should be fine. If you've got a
+
+153
+00:08:43,839 --> 00:08:47,420
+really slow drive that you're loading the game
+off of, you can lower this to
+
+154
+00:08:47,440 --> 00:08:51,660
+lower the quality of textures, load them in
+more slowly, etc., saving you VRAMm
+
+155
+00:08:51,680 --> 00:08:55,420
+and of course stuttering, hitching, micro
+stutters, etc. as you're loading
+
+156
+00:08:55,440 --> 00:08:59,100
+different textures, models, and things like
+that moving around the world.
+
+157
+00:08:59,120 --> 00:09:01,340
+Finally, texture filtering for me had a
+
+158
+00:09:01,360 --> 00:09:04,060
+small FPS boost lowering it from high to
+
+159
+00:09:04,080 --> 00:09:08,540
+medium, but visuals wise, I didn't see much of
+a change here at all. For me,
+
+160
+00:09:08,560 --> 00:09:12,220
+I'll be leaving this at medium. For the most
+part, basically everything is maxed
+
+161
+00:09:12,240 --> 00:09:16,460
+out except for a few options being shading,
+post-processing, and texture
+
+162
+00:09:16,480 --> 00:09:20,220
+filtering. And with these options, including
+I'll save a restart for just
+
+163
+00:09:20,240 --> 00:09:24,860
+now. Using a DLSS set to quality, I saw a
+pretty big boost in performance while
+
+164
+00:09:24,880 --> 00:09:26,540
+keeping the game looking as good as
+
+165
+00:09:26,560 --> 00:09:28,620
+possible. Obviously, we are quite
+
+166
+00:09:28,640 --> 00:09:31,819
+literally on early access V001,
+
+167
+00:09:31,839 --> 00:09:35,819
+so I have no doubt many improvements are
+coming. But for the state that the
+
+168
+00:09:35,839 --> 00:09:39,499
+game's currently in, I think things are pretty
+good. Compared to other AAA
+
+169
+00:09:39,519 --> 00:09:43,020
+titles and releases, I'm definitely impressed
+with the current state of the
+
+170
+00:09:43,040 --> 00:09:46,780
+game, and I'm definitely looking forward to
+its future. for both gameplay
+
+171
+00:09:46,800 --> 00:09:51,020
+improvements, more things to do as well as
+performance improvements. But already
+
+172
+00:09:51,040 --> 00:09:54,700
+these graphics settings are more than good
+enough, at least for me. Coming
+
+173
+00:09:54,720 --> 00:09:58,700
+from something like Armor or Armor adjacent
+games, the performance here
+
+174
+00:09:58,720 --> 00:10:02,860
+already knocks a lot of expectations out of
+the park. But yeah, that's it.
+
+175
+00:10:02,880 --> 00:10:05,740
+Hopefully you found this guide entertaining,
+if not useful. Thank you
+
+176
+00:10:05,760 --> 00:10:07,980
+all for watching. My Troubleshoot, and
+
+177
+00:10:08,000 --> 00:10:13,080
+I'll see you all next time. Ciao.

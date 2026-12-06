@@ -1,0 +1,2 @@
+If FFmpeg is not on PATH, put ffmpeg.exe and ffprobe.exe here on Windows,
+or the executable ffmpeg and ffprobe binaries here on Linux.

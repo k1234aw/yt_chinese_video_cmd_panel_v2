@@ -1,0 +1,29 @@
+{
+  "video": {
+    "max_height": 1080,
+    "crf": 18,
+    "preset": "medium"
+  },
+  "subtitle": {
+    "font": "Noto Sans SC SemiBold",
+    "font_size": 60,
+    "margin_v": 110,
+    "box_opacity": 0.4,
+    "box_padding_x": 4,
+    "box_padding_y": 5,
+    "box_corner_radius": 14,
+    "box_width_scale": 0.72,
+    "shadow": 2
+  },
+  "cleaner": {
+    "max_chars": 92,
+    "max_duration": 6.5,
+    "hard_gap": 0.8,
+    "wrap_width": 46
+  },
+  "transcription": {
+    "enabled": true,
+    "model": "small.en",
+    "compute_type": "int8"
+  }
+}
